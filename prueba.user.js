@@ -1,12 +1,12 @@
 // ==UserScript==
 // @name         Reglas de Puerto HTTP (192.168.100.1 y Google)
-// @namespace    https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/main/
-// @version      1.0.2
-// @description  Mantiene 192.168.100.1 en :1010 y prueba Google con :151515
+// @namespace    https://raw.githubusercontent.com/TU_USUARIO/TU_NOMBRE_REPO/main/
+// @version      1.0.3
+// @description  Redirige 192.168.100.1 a http://...:1010 y prueba Google con :1515
 // @match        *://192.168.100.1/*
 // @match        *://www.google.com/*
-// @updateURL    https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/refs/heads/main/prueba.user.js
-// @downloadURL  https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/refs/heads/main/prueba.user.js
+// @updateURL    https://raw.githubusercontent.com/TU_USUARIO/TU_NOMBRE_REPO/main/puerto-1010.user.js
+// @downloadURL  https://raw.githubusercontent.com/TU_USUARIO/TU_NOMBRE_REPO/main/puerto-1010.user.js
 // @run-at       document-start
 // @grant        none
 // ==/UserScript==
@@ -16,24 +16,22 @@
 
     const rules = [
         { host: '192.168.100.1', protocol: 'http:', port: '1010' },
-        { host: 'www.google.com', protocol: 'http:', port: '151515' }
+        { host: 'www.google.com', protocol: 'http:', port: '1515' }
     ];
 
     const url = new URL(window.location.href);
     const matchedRule = rules.find(r => r.host === url.hostname);
     if (!matchedRule) return;
 
-    // Evita bucles si ya se aplicó el puerto de prueba en Google
-    if (matchedRule.port === '151515' && url.href.includes(':151515')) return;
+    if (matchedRule.port === '1515' && url.href.includes(':1515')) return;
 
     const needsProtocol = url.protocol !== matchedRule.protocol;
-    const needsPort = matchedRule.port === '151515'
-        ? !url.href.includes(':151515')
+    const needsPort = matchedRule.port === '1515'
+        ? !url.href.includes(':1515')
         : url.port !== matchedRule.port;
 
     if (needsProtocol || needsPort) {
-        if (matchedRule.port === '151515') {
-            // Construye la URL con :151515 aunque exceda el rango estándar 0-65535
+        if (matchedRule.port === '1515') {
             const pathAndQuery = `${url.pathname}${url.search}${url.hash}`;
             const targetUrl = `${matchedRule.protocol}//${url.hostname}:${matchedRule.port}${pathAndQuery}`;
             window.location.replace(targetUrl);
