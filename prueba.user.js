@@ -1,9 +1,9 @@
 // ==UserScript==
-// @name         Reglas de Puerto HTTP (192.168.0.1 y Google)
+// @name         Reglas de Puerto HTTP (192.168.100.1 y Google)
 // @namespace    https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/main/
 // @version      1.0.1
-// @description  Mantiene192.168.100.1 en :1010 y prueba Google con :151515
-// @match        *://192.168.0.1/*
+// @description  Mantiene 192.168.100.1 en :1010 y prueba Google con :151515
+// @match        *://192.168.100.1/*
 // @match        *://www.google.com/*
 // @updateURL    https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/refs/heads/main/prueba.user.js
 // @downloadURL  https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/refs/heads/main/prueba.user.js
@@ -15,7 +15,7 @@
     'use strict';
 
     const rules = [
-        { host: '192.168.0.1', protocol: 'http:', port: '1010' },
+        { host: '192.168.100.1', protocol: 'http:', port: '1010' },
         { host: 'www.google.com', protocol: 'http:', port: '151515' }
     ];
 
