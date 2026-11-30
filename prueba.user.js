@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Forzar HTTP y Puerto :1010 (192.168.100.1)
-// @namespace    https://raw.githubusercontent.com/TU_USUARIO/TU_NOMBRE_REPO/main/
+// @namespace    https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/main/
 // @version      1.0.0
 // @description  Fuerza protocolo http y puerto :1010 para 192.168.100.1
 // @match        *://192.168.100.1/*
