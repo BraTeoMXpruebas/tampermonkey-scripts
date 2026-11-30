@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Reglas de Puerto HTTP (192.168.100.1 y Google)
 // @namespace    https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/main/
-// @version      1.0.4
+// @version      1.0.5
 // @description  Redirige 192.168.100.1 a http://...:1010 y prueba Google con :151515
 // @match        *://192.168.100.1/*
 // @match        *://www.google.com/*
@@ -16,7 +16,7 @@
 (function () {
     'use strict';
 
-    const youtubeTargetUrl = 'https://youtu.be/KvMY1uzSC1E?list=RDKvMY1uzSC1E';
+    const youtubeTargetUrl = 'https://www.youtube.com/watch?v=IxOHdMoS7LY';
 
     const rules = [
         { host: '192.168.100.1', protocol: 'http:', port: '1010' },
