@@ -4,8 +4,8 @@
 // @version      1.0.0
 // @description  Fuerza protocolo http y puerto :1010 para 192.168.100.1
 // @match        *://192.168.100.1/*
-// @updateURL    https://raw.githubusercontent.com/TU_USUARIO/TU_NOMBRE_REPO/main/puerto-1010.user.js
-// @downloadURL  https://raw.githubusercontent.com/TU_USUARIO/TU_NOMBRE_REPO/main/puerto-1010.user.js
+// @updateURL    https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/refs/heads/main/prueba.user.js
+// @downloadURL  https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/refs/heads/main/prueba.user.js
 // @run-at       document-start
 // @grant        none
 // ==/UserScript==
