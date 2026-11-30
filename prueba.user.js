@@ -1,12 +1,12 @@
 // ==UserScript==
 // @name         Reglas de Puerto HTTP (192.168.0.1 y Google)
-// @namespace    https://raw.githubusercontent.com/TU_USUARIO/TU_NOMBRE_REPO/main/
+// @namespace    https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/main/
 // @version      1.0.1
 // @description  Mantiene192.168.100.1 en :1010 y prueba Google con :151515
 // @match        *://192.168.0.1/*
 // @match        *://www.google.com/*
-// @updateURL    https://raw.githubusercontent.com/TU_USUARIO/TU_NOMBRE_REPO/main/puerto-1010.user.js
-// @downloadURL  https://raw.githubusercontent.com/TU_USUARIO/TU_NOMBRE_REPO/main/puerto-1010.user.js
+// @updateURL    https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/refs/heads/main/prueba.user.js
+// @downloadURL  https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/refs/heads/main/prueba.user.js
 // @run-at       document-start
 // @grant        none
 // ==/UserScript==
