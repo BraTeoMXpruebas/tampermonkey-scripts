@@ -1,10 +1,12 @@
 // ==UserScript==
 // @name         WispHub - Acceso automático a ONU
-// @namespace    7mTelecom
+// @namespace    https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/main/
 // @version      2.6.1
 // @description  Acceso a ONU y pestaña Advanced: máximo dos intentos por equipo y pestaña; excluye Instalaciones
 // @match        https://*.wisphub.app/*
 // @match        https://*.wisphub.net/*
+// @updateURL    https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/refs/heads/main/7m.user.js
+// @downloadURL  https://raw.githubusercontent.com/BraTeoMXpruebas/tampermonkey-scripts/refs/heads/main/7m.user.js
 // @exclude      /^https:\/\/(?:[^/]+\.)?wisphub\.(?:app|net)\/Instalaciones(?:[/?#].*)?$/i
 // @include      /^http:\/\/10\.\d{1,3}\.\d{1,3}\.\d{1,3}:1025\/.*/
 // @run-at       document-start
