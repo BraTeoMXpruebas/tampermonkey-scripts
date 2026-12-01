@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         WispHub - Acceso automático a ONU
 // @namespace    7mTelecom
-// @version      2.6
+// @version      2.6.0
 // @description  Acceso a ONU y pestaña Advanced: máximo dos intentos por equipo y pestaña; excluye Instalaciones
 // @match        https://*.wisphub.app/*
 // @match        https://*.wisphub.net/*
